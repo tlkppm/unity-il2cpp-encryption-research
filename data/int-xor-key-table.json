@@ -1,0 +1,647 @@
+{
+  "seed": 0,
+  "length": 128,
+  "note": "index 0 is the static-cctor sentinel 0x7FFFFFFF; indices 1..127 are produced by 127 successive Random.Next() calls on a fresh System.Random(seed) instance.",
+  "keys": [
+    {
+      "index": 0,
+      "hex": "0x7FFFFFFF",
+      "decimal": 2147483647
+    },
+    {
+      "index": 1,
+      "hex": "0x5CF58A1A",
+      "decimal": 1559595546
+    },
+    {
+      "index": 2,
+      "hex": "0x689E1E0C",
+      "decimal": 1755192844
+    },
+    {
+      "index": 3,
+      "hex": "0x624E9146",
+      "decimal": 1649316166
+    },
+    {
+      "index": 4,
+      "hex": "0x4771D36F",
+      "decimal": 1198642031
+    },
+    {
+      "index": 5,
+      "hex": "0x1A5F4B5D",
+      "decimal": 442452829
+    },
+    {
+      "index": 6,
+      "hex": "0x47898975",
+      "decimal": 1200195957
+    },
+    {
+      "index": 7,
+      "hex": "0x73F8B1E4",
+      "decimal": 1945678308
+    },
+    {
+      "index": 8,
+      "hex": "0x389948D8",
+      "decimal": 949569752
+    },
+    {
+      "index": 9,
+      "hex": "0x7D2059AD",
+      "decimal": 2099272109
+    },
+    {
+      "index": 10,
+      "hex": "0x2308BF67",
+      "decimal": 587775847
+    },
+    {
+      "index": 11,
+      "hex": "0x255D2F65",
+      "decimal": 626863973
+    },
+    {
+      "index": 12,
+      "hex": "0x3BD0F7D5",
+      "decimal": 1003550677
+    },
+    {
+      "index": 13,
+      "hex": "0x50FAF8F5",
+      "decimal": 1358625013
+    },
+    {
+      "index": 14,
+      "hex": "0x3C18F719",
+      "decimal": 1008269081
+    },
+    {
+      "index": 15,
+      "hex": "0x7DB721DB",
+      "decimal": 2109153755
+    },
+    {
+      "index": 16,
+      "hex": "0x03E310C8",
+      "decimal": 65212616
+    },
+    {
+      "index": 17,
+      "hex": "0x6E62252B",
+      "decimal": 1851925803
+    },
+    {
+      "index": 18,
+      "hex": "0x7F67887C",
+      "decimal": 2137491580
+    },
+    {
+      "index": 19,
+      "hex": "0x56ADDF34",
+      "decimal": 1454235444
+    },
+    {
+      "index": 20,
+      "hex": "0x28448B3B",
+      "decimal": 675580731
+    },
+    {
+      "index": 21,
+      "hex": "0x68907037",
+      "decimal": 1754296375
+    },
+    {
+      "index": 22,
+      "hex": "0x6C8CF5F8",
+      "decimal": 1821177336
+    },
+    {
+      "index": 23,
+      "hex": "0x7EF6A685",
+      "decimal": 2130093701
+    },
+    {
+      "index": 24,
+      "hex": "0x042D1000",
+      "decimal": 70062080
+    },
+    {
+      "index": 25,
+      "hex": "0x5997B2EC",
+      "decimal": 1503113964
+    },
+    {
+      "index": 26,
+      "hex": "0x435D475E",
+      "decimal": 1130186590
+    },
+    {
+      "index": 27,
+      "hex": "0x778DEC64",
+      "decimal": 2005789796
+    },
+    {
+      "index": 28,
+      "hex": "0x5803F100",
+      "decimal": 1476653312
+    },
+    {
+      "index": 29,
+      "hex": "0x45FE0C53",
+      "decimal": 1174277203
+    },
+    {
+      "index": 30,
+      "hex": "0x0A61CF93",
+      "decimal": 174182291
+    },
+    {
+      "index": 31,
+      "hex": "0x17F3B2B3",
+      "decimal": 401846963
+    },
+    {
+      "index": 32,
+      "hex": "0x3A06A00D",
+      "decimal": 973512717
+    },
+    {
+      "index": 33,
+      "hex": "0x2609BA4A",
+      "decimal": 638171722
+    },
+    {
+      "index": 34,
+      "hex": "0x7E889A40",
+      "decimal": 2122881600
+    },
+    {
+      "index": 35,
+      "hex": "0x5243E929",
+      "decimal": 1380182313
+    },
+    {
+      "index": 36,
+      "hex": "0x61A8CA75",
+      "decimal": 1638451829
+    },
+    {
+      "index": 37,
+      "hex": "0x03E3F5CF",
+      "decimal": 65271247
+    },
+    {
+      "index": 38,
+      "hex": "0x30C4C174",
+      "decimal": 818200948
+    },
+    {
+      "index": 39,
+      "hex": "0x2BEC126C",
+      "decimal": 736891500
+    },
+    {
+      "index": 40,
+      "hex": "0x7A8DE40F",
+      "decimal": 2056119311
+    },
+    {
+      "index": 41,
+      "hex": "0x40A812F4",
+      "decimal": 1084756724
+    },
+    {
+      "index": 42,
+      "hex": "0x5BA4FCBE",
+      "decimal": 1537539262
+    },
+    {
+      "index": 43,
+      "hex": "0x0F3A01C2",
+      "decimal": 255459778
+    },
+    {
+      "index": 44,
+      "hex": "0x2300754D",
+      "decimal": 587232589
+    },
+    {
+      "index": 45,
+      "hex": "0x741BC91E",
+      "decimal": 1947978014
+    },
+    {
+      "index": 46,
+      "hex": "0x65BAE104",
+      "decimal": 1706746116
+    },
+    {
+      "index": 47,
+      "hex": "0x2B2811EB",
+      "decimal": 724046315
+    },
+    {
+      "index": 48,
+      "hex": "0x3A85D14B",
+      "decimal": 981848395
+    },
+    {
+      "index": 49,
+      "hex": "0x12CB29B5",
+      "decimal": 315304373
+    },
+    {
+      "index": 50,
+      "hex": "0x1C540A98",
+      "decimal": 475269784
+    },
+    {
+      "index": 51,
+      "hex": "0x347D47FE",
+      "decimal": 880625662
+    },
+    {
+      "index": 52,
+      "hex": "0x5BFF3DA8",
+      "decimal": 1543454120
+    },
+    {
+      "index": 53,
+      "hex": "0x4F569946",
+      "decimal": 1331075398
+    },
+    {
+      "index": 54,
+      "hex": "0x3E75BCB5",
+      "decimal": 1047903413
+    },
+    {
+      "index": 55,
+      "hex": "0x18F2EC6A",
+      "decimal": 418573418
+    },
+    {
+      "index": 56,
+      "hex": "0x70689421",
+      "decimal": 1885901857
+    },
+    {
+      "index": 57,
+      "hex": "0x69A77786",
+      "decimal": 1772582790
+    },
+    {
+      "index": 58,
+      "hex": "0x5E218146",
+      "decimal": 1579254086
+    },
+    {
+      "index": 59,
+      "hex": "0x6DDA2082",
+      "decimal": 1843011714
+    },
+    {
+      "index": 60,
+      "hex": "0x570203FE",
+      "decimal": 1459749886
+    },
+    {
+      "index": 61,
+      "hex": "0x4FFB9D10",
+      "decimal": 1341889808
+    },
+    {
+      "index": 62,
+      "hex": "0x1BF4C0E4",
+      "decimal": 469024996
+    },
+    {
+      "index": 63,
+      "hex": "0x729B3C84",
+      "decimal": 1922776196
+    },
+    {
+      "index": 64,
+      "hex": "0x72BE8A1A",
+      "decimal": 1925089818
+    },
+    {
+      "index": 65,
+      "hex": "0x0B150CB4",
+      "decimal": 185928884
+    },
+    {
+      "index": 66,
+      "hex": "0x6B568F57",
+      "decimal": 1800834903
+    },
+    {
+      "index": 67,
+      "hex": "0x15C73D8B",
+      "decimal": 365378955
+    },
+    {
+      "index": 68,
+      "hex": "0x52725EB4",
+      "decimal": 1383227060
+    },
+    {
+      "index": 69,
+      "hex": "0x69D50DEF",
+      "decimal": 1775570415
+    },
+    {
+      "index": 70,
+      "hex": "0x1C0E5766",
+      "decimal": 470701926
+    },
+    {
+      "index": 71,
+      "hex": "0x7FFF1AF8",
+      "decimal": 2147425016
+    },
+    {
+      "index": 72,
+      "hex": "0x3D9D63B7",
+      "decimal": 1033724855
+    },
+    {
+      "index": 73,
+      "hex": "0x537B7610",
+      "decimal": 1400600080
+    },
+    {
+      "index": 74,
+      "hex": "0x5C1FFB24",
+      "decimal": 1545599780
+    },
+    {
+      "index": 75,
+      "hex": "0x679C7846",
+      "decimal": 1738307654
+    },
+    {
+      "index": 76,
+      "hex": "0x0CEB7379",
+      "decimal": 216757113
+    },
+    {
+      "index": 77,
+      "hex": "0x5D52F436",
+      "decimal": 1565717558
+    },
+    {
+      "index": 78,
+      "hex": "0x5BF63138",
+      "decimal": 1542861112
+    },
+    {
+      "index": 79,
+      "hex": "0x101146E1",
+      "decimal": 269567713
+    },
+    {
+      "index": 80,
+      "hex": "0x73DCD1E7",
+      "decimal": 1943851495
+    },
+    {
+      "index": 81,
+      "hex": "0x18353573",
+      "decimal": 406140275
+    },
+    {
+      "index": 82,
+      "hex": "0x3D081B19",
+      "decimal": 1023941401
+    },
+    {
+      "index": 83,
+      "hex": "0x4538C74B",
+      "decimal": 1161348939
+    },
+    {
+      "index": 84,
+      "hex": "0x29AA01BB",
+      "decimal": 699007419
+    },
+    {
+      "index": 85,
+      "hex": "0x55E48794",
+      "decimal": 1441040276
+    },
+    {
+      "index": 86,
+      "hex": "0x3BF4750A",
+      "decimal": 1005876490
+    },
+    {
+      "index": 87,
+      "hex": "0x6AB006C6",
+      "decimal": 1789920966
+    },
+    {
+      "index": 88,
+      "hex": "0x6793FD94",
+      "decimal": 1737751956
+    },
+    {
+      "index": 89,
+      "hex": "0x6595ADD6",
+      "decimal": 1704308182
+    },
+    {
+      "index": 90,
+      "hex": "0x61DB5507",
+      "decimal": 1641764103
+    },
+    {
+      "index": 91,
+      "hex": "0x780152EE",
+      "decimal": 2013352686
+    },
+    {
+      "index": 92,
+      "hex": "0x25C27488",
+      "decimal": 633500808
+    },
+    {
+      "index": 93,
+      "hex": "0x42EAA0F1",
+      "decimal": 1122672881
+    },
+    {
+      "index": 94,
+      "hex": "0x54EA0E6D",
+      "decimal": 1424625261
+    },
+    {
+      "index": 95,
+      "hex": "0x2A9246FF",
+      "decimal": 714229503
+    },
+    {
+      "index": 96,
+      "hex": "0x24B35210",
+      "decimal": 615731728
+    },
+    {
+      "index": 97,
+      "hex": "0x6909C039",
+      "decimal": 1762246713
+    },
+    {
+      "index": 98,
+      "hex": "0x1C7B77A7",
+      "decimal": 477853607
+    },
+    {
+      "index": 99,
+      "hex": "0x17EB6899",
+      "decimal": 401303705
+    },
+    {
+      "index": 100,
+      "hex": "0x08C539C7",
+      "decimal": 147143111
+    },
+    {
+      "index": 101,
+      "hex": "0x4FF3A379",
+      "decimal": 1341367161
+    },
+    {
+      "index": 102,
+      "hex": "0x58B5B336",
+      "decimal": 1488302902
+    },
+    {
+      "index": 103,
+      "hex": "0x50B0C35B",
+      "decimal": 1353761627
+    },
+    {
+      "index": 104,
+      "hex": "0x76BCD24E",
+      "decimal": 1992086094
+    },
+    {
+      "index": 105,
+      "hex": "0x1C54EF9F",
+      "decimal": 475328415
+    },
+    {
+      "index": 106,
+      "hex": "0x76DFE446",
+      "decimal": 1994384454
+    },
+    {
+      "index": 107,
+      "hex": "0x0883C798",
+      "decimal": 142854040
+    },
+    {
+      "index": 108,
+      "hex": "0x73369E21",
+      "decimal": 1932959265
+    },
+    {
+      "index": 109,
+      "hex": "0x56D9446E",
+      "decimal": 1457079406
+    },
+    {
+      "index": 110,
+      "hex": "0x0C0778F1",
+      "decimal": 201816305
+    },
+    {
+      "index": 111,
+      "hex": "0x13159FEB",
+      "decimal": 320184299
+    },
+    {
+      "index": 112,
+      "hex": "0x0DB1464E",
+      "decimal": 229721678
+    },
+    {
+      "index": 113,
+      "hex": "0x4E103A65",
+      "decimal": 1309686373
+    },
+    {
+      "index": 114,
+      "hex": "0x79FD4E9A",
+      "decimal": 2046643866
+    },
+    {
+      "index": 115,
+      "hex": "0x3ECCCE8B",
+      "decimal": 1053609611
+    },
+    {
+      "index": 116,
+      "hex": "0x12F381F7",
+      "decimal": 317948407
+    },
+    {
+      "index": 117,
+      "hex": "0x56BBF998",
+      "decimal": 1455159704
+    },
+    {
+      "index": 118,
+      "hex": "0x48F13AC9",
+      "decimal": 1223768777
+    },
+    {
+      "index": 119,
+      "hex": "0x1CDA0286",
+      "decimal": 484049542
+    },
+    {
+      "index": 120,
+      "hex": "0x4F2097A9",
+      "decimal": 1327536041
+    },
+    {
+      "index": 121,
+      "hex": "0x00A68891",
+      "decimal": 10913937
+    },
+    {
+      "index": 122,
+      "hex": "0x2E333FF6",
+      "decimal": 775110646
+    },
+    {
+      "index": 123,
+      "hex": "0x6CDCB0DD",
+      "decimal": 1826402525
+    },
+    {
+      "index": 124,
+      "hex": "0x07F9B8E8",
+      "decimal": 133806312
+    },
+    {
+      "index": 125,
+      "hex": "0x240D0477",
+      "decimal": 604832887
+    },
+    {
+      "index": 126,
+      "hex": "0x5A3CA670",
+      "decimal": 1513924208
+    },
+    {
+      "index": 127,
+      "hex": "0x7AB2C2C5",
+      "decimal": 2058535621
+    }
+  ]
+}
